@@ -1,6 +1,6 @@
 # Awesome-Construction-HR-Payroll
 
-# Top Construction HR & Payroll Ecosystem
+## Top Construction HR & Payroll Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Certified Payroll, Field Time Tracking & Self-Hosted Construction HR Platforms*  
