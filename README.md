@@ -22,26 +22,15 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Foundation Software](https://www.foundationsoft.com/)**  
-  **Construction accounting and payroll built for contractors.** Handles certified payroll, union reporting, and job costing. Positioned for specialty and general contractors needing construction-specific payroll logic that generic payroll tools miss.
-
-- **[Viewpoint Vista](https://www.viewpoint.com/)**  
-  **Enterprise construction ERP with payroll and HR modules.** Covers job costing, certified payroll, and field time integration. Positioned for mid-market to large contractors wanting a unified construction management platform.
-
-- **[CMiC](https://www.cmicglobal.com/)**  
-  **Construction ERP with HR and payroll capabilities.** Designed for general contractors and construction firms needing financials, project management, and payroll in one system.
-
-- **[Sage 100 Contractor](https://www.sage.com/)**  
-  **Construction accounting with payroll.** Handles job costing, certified payroll, and field time tracking. Positioned for small to mid-sized contractors wanting an established desktop/cloud accounting foundation.
-
-- **[Procore](https://www.procore.com/)**  
-  **Construction management platform with payroll integrations.** Procore itself is not a payroll engine—it connects to payroll providers and handles field time tracking, daily logs, and job costing. Best for contractors already standardized on Procore's project management suite.
-
-- **[ClockShark](https://www.clockshark.com/)**  
-  **Field time tracking with payroll integration.** GPS-enabled time clock, scheduling, and job costing that feeds payroll. Positioned for construction crews needing accurate field hours without manual timesheets.
-
-- **[ExakTime](https://www.exaktime.com/)**  
-  **Field time and attendance for construction.** Rugged time clocks and mobile apps for crews, with payroll export. Positioned for contractors with multiple job sites and crews.
+| Product | Description | Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Sage 100 Contractor](https://www.sage.com/)** | Construction accounting with payroll, job costing, certified payroll, and field time tracking for small to mid-sized contractors. | Starts ~$115/user/month (estimated; quote-based by modules & deployment) | No direct free trial (live demos only; 3rd-party cloud hosts offer ~30-day hosted test drives) | ~$13.4B–$13.9B market cap (£2.783B FY26 revenue, Sage Group) |
+| **[Viewpoint Vista](https://www.viewpoint.com/)** | Enterprise construction ERP with payroll, HR, job costing, certified payroll, and field time integration for mid-market to large contractors. | Quote-based (enterprise annual contracts typically $10,000+/year) | No free tier or free trial (live demo & scoped quote via sales) | ~$12B–$12.7B market cap (~$3.59B FY25 revenue, Trimble; Viewpoint acquired for $1.2B) |
+| **[Procore](https://www.procore.com/)** | Construction management platform with payroll integrations, field time tracking, daily logs, and job costing. | Starts ~$10,000–$15,000+/year (ACV-based; includes unlimited users) | No self-serve free trial (guided demo/sandbox via sales; free network/bid board tools only) | ~$11.5B–$12B market cap (~$1.32B annual revenue) |
+| **[Foundation Software](https://www.foundationsoft.com/)** | Construction accounting and payroll built for specialty and general contractors (certified payroll, union reporting, job costing). | Starts ~$500/month (estimated entry-level; modular quote-based) | No free tier or free trial (custom live software demo only) | >$2B target valuation (>$200M est. annual revenue) |
+| **[ClockShark](https://www.clockshark.com/)** | Field time tracking with GPS time clock, scheduling, job costing, and payroll integration for construction crews. | Starts $40/month base + $9/user/month (Standard); Pro starts $60/mo + $11/user/mo | 14-day free trial (full Pro plan features, no credit card required) | ~$134M–$188M est. valuation (~$27M est. ARR) |
+| **[CMiC](https://www.cmicglobal.com/)** | Enterprise construction ERP with financials, project management, HR, and payroll capabilities for general contractors. | Quote-based (enterprise ERP; typically $15,000+/year by modules & users) | No free tier or free trial (personalized product demo via sales) | ~$75M–$140M est. annual revenue (private) |
+| **[ExakTime](https://www.exaktime.com/)** | Field time and attendance for construction with rugged time clocks, mobile apps, GPS/geofencing, and payroll export. | Starts $9/user/month (Time Essential, billed annually + base fee); Time + Payroll starts $20/user/mo | Custom free trial (no fixed public trial days; requires demo/consultation to provision) | ~$20.6M–$30.9M est. annual revenue (Arcoro parent) |
 
 ## Open-Source GitHub Projects
 
