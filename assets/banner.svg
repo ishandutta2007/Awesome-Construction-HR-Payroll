@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Orbs (Background Layer) -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;130;160" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="150" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;910;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="150;190;150" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Accent Line -->
+  <rect x="80" y="258" width="1040" height="3" rx="1.5" fill="#334155"/>
+  <rect x="80" y="258" width="220" height="3" rx="1.5" fill="url(#accentGrad)">
+    <animate attributeName="x" values="80;900;80" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Feature Pills (Positioned below subtitle, never overlapping text) -->
+  <g transform="translate(80, 206)">
+    <rect x="0" y="0" width="168" height="32" rx="16" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="84" y="21" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#fbbf24">Certified Payroll</text>
+
+    <rect x="184" y="0" width="172" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="270" y="21" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7dd3fc">Union &amp; Prevailing Wage</text>
+
+    <rect x="372" y="0" width="168" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+    <text x="456" y="21" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#6ee7b7">Field Time Tracking</text>
+
+    <rect x="556" y="0" width="156" height="32" rx="16" fill="#1e293b" stroke="#a78bfa" stroke-width="1.2"/>
+    <text x="634" y="21" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#c4b5fd">Open-Source HRMS</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Drawn Last so always on top) -->
+  <text x="80" y="112" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+    Awesome Construction HR &amp; Payroll
+  </text>
+  <text x="80" y="156" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1">
+    Curated SaaS Platforms &amp; Open-Source Projects for Contractors, Field Crews &amp; Job Costing
+  </text>
+</svg>
