@@ -49,7 +49,7 @@ Structurally, the sector is **moderately concentrated at the enterprise tier**�
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub Stars_Count (descending):
+Sorted by GitHub_Stars_Count (descending):
 
 - **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **The most mature open-source HRMS foundation that can be extended for construction.** **GPL-3.0**, Python/Frappe Framework. **13+ modules**: employee lifecycle, leave, attendance with geolocation check-in/check-out, expense claims with multi-level approvals, performance management, and **payroll & taxation with salary structures and income tax slabs**. **Mobile app** for field check-in/check-out and leave approvals. **Seamless ERPNext accounting integration**. **Best for contractors wanting a proven HRMS foundation** they can customize for construction payroll needs.
