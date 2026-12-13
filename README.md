@@ -49,24 +49,24 @@ Structurally, the sector is **moderately concentrated at the enterprise tier**�
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **The most mature open-source HRMS foundation that can be extended for construction.** **GPL-3.0**, Python/Frappe Framework. **13+ modules**: employee lifecycle, leave, attendance with geolocation check-in/check-out, expense claims with multi-level approvals, performance management, and **payroll & taxation with salary structures and income tax slabs**. **Mobile app** for field check-in/check-out and leave approvals. **Seamless ERPNext accounting integration**. **Best for contractors wanting a proven HRMS foundation** they can customize for construction payroll needs.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   **Open-source time-tracking platform suited for field crews and project-based billing.** **MIT**, PHP/Symfony. Supports multi-user timesheets, customer/project/activity hierarchies, overtime tracking, exportable reports (PDF, Excel, CSV), and REST APIs for payroll integration. **Best for contractors needing self-hosted project time tracking** that feeds external payroll engines.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   **Free, open-source HRMS and payroll suite.** **LGPL-3.0**, Python/Django. Includes recruitment, onboarding, attendance, leave management, asset tracking, and **payroll processing** with configurable allowances and deductions. **Best for small to mid-sized contractors** seeking a modern self-hosted HR & payroll dashboard.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   **Long-standing open-source HR management system.** **GPL-2.0**, PHP. Covers employee information management, time & attendance, leave tracking, and performance management, with extensibility for payroll exports. **Best for organizations wanting a battle-tested, modular HR core**.
 
-- **[exaMath](https://github.com/ikantkode/exaMath)** [![GitHub stars](https://img.shields.io/github/stars/ikantkode/exaMath?style=social&color=white)](https://github.com/ikantkode/exaMath/stargazers)  
+- **[exaMath](https://github.com/ikantkode/exaMath)** [![GitHub_Stars](https://img.shields.io/github/stars/ikantkode/exaMath?style=social&color=white)](https://github.com/ikantkode/exaMath/stargazers)  
   **Purpose-built open-source construction payroll platform.** **Full-stack multi-tenant construction accounting** with dedicated payroll for office and field staff. **Wage type support is construction-specific**: **Union** (wages paid per period, benefits paid monthly), **Prevailing** (combined wage + benefit), and **Private** (combined). **Schedule of Values** with CSI codes, timesheets per project, and **Express.js/TypeScript/Prisma/PostgreSQL** with Docker Compose deployment.
 
-- **[SSC Payroll (Odoo)](https://github.com/Znad-Odoo-DEV/ssc_payroll)** [![GitHub stars](https://img.shields.io/github/stars/Znad-Odoo-DEV/ssc_payroll?style=social&color=white)](https://github.com/Znad-Odoo-DEV/ssc_payroll/stargazers)  
+- **[SSC Payroll (Odoo)](https://github.com/Znad-Odoo-DEV/ssc_payroll)** [![GitHub_Stars](https://img.shields.io/github/stars/Znad-Odoo-DEV/ssc_payroll?style=social&color=white)](https://github.com/Znad-Odoo-DEV/ssc_payroll/stargazers)  
   **Construction payroll module for Odoo 18.** Attendance-driven payroll for multi-company construction groups, overtime split, per-project cost distribution, salary batches for WPS/cash, and OWL payroll dashboard (**LGPL-3**).
 
 ### 🧩 Additional Strong Open-Source Options
